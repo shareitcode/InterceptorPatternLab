@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="InterceptorPatternLab.Application/InterceptorPatternLab.Application.csproj" />
+  <Project Path="InterceptorPatternLab.Core/InterceptorPatternLab.Core.csproj" />
+  <Project Path="InterceptorPatternLab.Infrastructure.Core/InterceptorPatternLab.Infrastructure.Core.csproj" />
+  <Project Path="InterceptorPatternLab.Tests/InterceptorPatternLab.Tests.csproj" />
+</Solution>

@@ -1,0 +1,3 @@
+namespace InterceptorPatternLab.Application.Repositories;
+
+public interface LabRepository;
